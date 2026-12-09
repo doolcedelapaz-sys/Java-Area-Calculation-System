@@ -127,19 +127,6 @@ Java-Area-Calculation-System/
 └── README.md
 ```
 
-## 9. How to Run
-
-Compile the Java files:
-
-```bash
-javac *.java
-```
-
-Run the application:
-
-```bash
-java Main
-```
 
 ## 10. Author
 
